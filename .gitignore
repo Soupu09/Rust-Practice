@@ -1,0 +1,12 @@
+
+# Rust build folders
+**/target/
+
+# Compiled Windows files
+*.exe
+*.pdb
+
+# Temporary files
+*.tmp
+
+my_first_rust/main1

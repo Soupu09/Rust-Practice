@@ -1,0 +1,6 @@
+fn main() {
+    let multiply = |a: i32, b: i32| -> i32 {
+        a * b
+    };
+    println!("Result: {}", multiply(5, 4));
+}
